@@ -1,0 +1,7 @@
+streamlit
+pandas
+scikit-learn
+plotly
+openpyxl
+pyarrow
+xgboost

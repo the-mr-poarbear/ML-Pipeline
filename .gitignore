@@ -1,0 +1,54 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Datasets & generated outputs (uncomment if you want to track small CSVs)
+data/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# Trained model artifacts
+*.pkl
+*.pickle
+*.joblib
+*.model
+*.json.model
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Testing & linting caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDEs & editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
