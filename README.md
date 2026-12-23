@@ -1,4 +1,4 @@
-# 🧪 ML Pipeline
+# ML Pipeline
 
 An interactive **Streamlit** app for building, configuring, and evaluating end-to-end machine learning pipelines on tabular datasets—with no boilerplate required.
 
